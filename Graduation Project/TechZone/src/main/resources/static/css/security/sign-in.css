@@ -1,0 +1,37 @@
+.container {
+    width: 950px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    height: auto;
+}
+
+aside {
+    flex-shrink: 0;
+    width: 520px;
+    height: 380px;
+    padding: 10px;
+}
+
+article {
+    flex-shrink: 0;
+    width: 520px;
+    max-height: 100%;
+    padding: 10px;
+}
+
+.card {
+    width: 450px;
+    height: auto;
+    box-shadow: 12px 12px 20px rgba(0, 0, 0, 0.15),
+    -12px -12px 20px rgba(0, 0, 0, 0.15),
+    12px -12px 20px rgba(0, 0, 0, 0.1),
+    -12px 12px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 6%;
+}
+
+.btn-success {
+    background-color: #3cc53c;
+    border: #3cc53c;
+}

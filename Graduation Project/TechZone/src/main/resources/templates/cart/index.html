@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Tech Zone</title>
+    <link rel="shortcut icon" href="/img/logo/logo.png" type="image/x-icon">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
+
+    <!-- Icon -->
+    <script src="https://kit.fontawesome.com/8062880e27.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/layout/layout.css">
+    <link rel="stylesheet" href="/css/layout/menu.css">
+    <link rel="stylesheet" href="/css/layout/banner.css">
+    <link rel="stylesheet" href="/css/layout/footer.css">
+    <link rel="stylesheet" href="/css/cart/index.css">
+</head>
+
+<body>
+    <header id="menu">
+    <div class="container d-flex justify-content-between align-items-center menu">
+        <div class="col-auto">
+            <img src="/img/logo/logo2.png" class="img" alt="">
+        </div>
+
+        <nav class="col-auto">
+            <ul class="nav nav-underline justify-content-center">
+                <li class="nav-item p-3">
+                    <a class="nav-link" href="/product">
+                        <i class="fa-brands fa-product-hunt"></i>
+                        Product
+                    </a>
+                </li>
+
+                <li class="nav-item p-3">
+                    <a class="nav-link" href="/cart">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        Cart
+                    </a>
+                </li>
+
+                <li class="nav-item p-3">
+                    <a class="nav-link" href="/order">
+                        <i class="fa-solid fa-layer-group"></i>
+                        Order
+                    </a>
+                </li>
+
+                <li class="nav-item dropdown p-3" th:if="${#authentication != null and #authentication.authorities.?[authority == 'ROLE_ADMIN'].size() > 0}">
+                    <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">Management</a>
+                    <ul class="dropdown-menu mt-3">
+                        <li><a class="dropdown-item" href="/admin/product">Product Management</a></li>
+                        <li><a class="dropdown-item" href="/admin/account">Accounts Management</a></li>
+                        <li><a class="dropdown-item" href="/admin/order">Order Management</a></li>
+                        <li><a class="dropdown-item" href="/admin/dashboard">Dashboard</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item p-3">
+                    <a class="nav-link" href="#">
+                        <i class="fa-solid fa-circle-info"></i>
+                        About
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="col-auto">
+            <div th:if="${#authentication == null or #authentication.name == 'anonymousUser'}">
+                <a href="/sign-in">Sign In</a> <span class="text-light"> | </span>
+                <a href="/sign-up">Sign Up</a>
+            </div>
+
+            <div th:if="${#authentication != null and #authentication.name != 'anonymousUser'}">
+                <a href="/account">Hello, <span th:text="${#authentication.name}"></span></a> <span> | </span>
+                <a href="/logout" class="fw-bold text-danger">Log Out</a>
+            </div>
+        </div>
+    </div>
+</header>
+
+    <div id="banner"></div>
+
+    <section>
+        <div class="container container-card my-5">
+            <div class="row">
+                <div class="col-12">
+                    <div class="cart-table table-responsive">
+                        <table class="table">
+                            <thead class="thead-dark">
+                                <tr>
+                                    <th scope="col">Image</th>
+                                    <th scope="col">Name</th>
+                                    <th scope="col">Price</th>
+                                    <th scope="col">Quantity</th>
+                                    <th scope="col">Total</th>
+                                    <th scope="col">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr th:each="c : ${cart}">
+                                    <td>
+                                        <img th:src="@{|/upload/product/${c.photo}|}" alt="">
+                                    </td>
+                                    <td>
+                                        <div class="product-info">
+                                            <span>[[${c.name}]]</span>
+                                        </div>
+                                    </td>
+                                    <td class="price">[[${c.price}]]<span>$</span></td>
+                                    <form method="post" th:action="@{/cart/update/{id}(id=${c.id})}">
+                                        <td>
+                                            <input type="number" class="form-control quantity" th:value="${c.quantity}" name="quantity" min="1" id="quantity-${c.id}">
+                                        </td>
+                                        <td class="total" id="total-${c.id}">[[${c.total}]]<span>$</span></td>
+                                        <td>
+                                            <button class="btn btn-warning btn-sm update-btn">Update</button>
+                                            <a th:href="@{/cart/remove/{id}(id=${c.id})}" class="btn btn-sm remove-btn">X</a>
+                                        </td>
+                                    </form>
+                                </tr>
+                            </tbody>
+                            <p class="text-danger">[[${fail}]]</p>
+                        </table>
+                    </div>
+
+                    <div class="d-flex justify-content-between mt-3">
+                        <h4 class="total-price">TOTAL: <span class="text-danger">[[${total}]]$</span></h4>
+                        <a class="btn btn-danger" href="/payment">Order Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer" class="bg-light py-4"></footer>
+</body>
+
+<script src="/js/banner.js"></script>
+<script src="/js/footer.js"></script>
+
+<script>
+    function updateTotal(productId, price) {
+        const quantityInput = document.getElementById(`quantity-${productId}`);
+        const totalElement = document.getElementById(`total-${productId}`);
+        let quantity = parseInt(quantityInput.value);
+
+        if (quantity < 1 || isNaN(quantity)) {
+            quantity = 1;
+            quantityInput.value = 1;
+        }
+
+        if (quantity > 10) {
+            quantity = 10;
+            quantityInput.value = 10;
+        }
+
+        const total = price * quantity;
+        totalElement.textContent = `${total}$`;
+    }
+
+    document.querySelectorAll('.quantity').forEach(input => {
+        input.addEventListener('input', function () {
+            const productId = this.id.split('-')[1];
+            const price = parseFloat(this.closest('tr').querySelector('.price').textContent.split('$')[0].trim());
+
+            updateTotal(productId, price);
+            updateCartTotal();
+        });
+    });
+
+    document.querySelectorAll('.quantity').forEach(input => {
+        input.addEventListener('keypress', function (event) {
+            if (event.key === '-' || event.key === 'e') {
+                event.preventDefault();
+            }
+        });
+
+        input.addEventListener('input', function () {
+            if (this.value === '0' || this.value === '') {
+                this.value = 1;
+            }
+
+            if (this.value > 10) {
+                this.value = 10;
+            }
+        });
+    });
+
+    function updateCartTotal() {
+        let cartTotal = 0;
+        document.querySelectorAll('.total').forEach(totalElement => {
+            cartTotal += parseFloat(totalElement.textContent.split('$')[0].trim());
+        });
+        document.querySelector('.total-price').textContent = `TOTAL: ${cartTotal}$`;
+    }
+</script>
+
+</html>

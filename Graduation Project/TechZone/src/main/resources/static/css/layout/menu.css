@@ -1,0 +1,61 @@
+.img {
+    width: 80px;
+    height: 80px;
+    clip-path: circle(50%);
+}
+
+#menu {
+    font-family: 'Poppins', sans-serif;
+}
+
+#menu a {
+    text-decoration: none;
+    font-size: 16px;
+    color: #0000de;
+}
+
+#menu a:hover, #menu a:focus {
+    text-decoration: inherit;
+    font-size: 16px;
+}
+
+.dropdown-menu {
+    width: 230px;
+    height: 200px;
+    padding: 10px 0;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.dropdown-menu a {
+    font-size: 16px;
+    color: #0000de;
+    padding: 10px 20px;
+    border: none;
+    transition: color 0.3s ease-in-out, transform 0.4s ease-in-out;
+}
+
+.dropdown-menu a:hover {
+    color: #cda45e;
+    background-color: transparent;
+    border-radius: 0;
+    transform: translateX(10px);
+    transition: transform 0.4s ease-in-out, opacity 0.4s ease-in-out;
+}
+
+.input-container {
+    position: relative;
+}
+
+.search-icon {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+    pointer-events: none;
+}
+
+li {
+    list-style-type: none;
+}

@@ -1,0 +1,8 @@
+#banner {
+    margin-top: 80px;
+    height: 650px;
+}
+
+.carousel-inner .carousel-item img {
+    height: 650px;
+}

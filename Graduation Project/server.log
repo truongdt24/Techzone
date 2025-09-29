@@ -1,0 +1,1847 @@
+18-12-2024 00:07:38.106 [http-nio-8081-exec-2] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.avatar,
+        a1_0.email,
+        a1_0.fullname,
+        a1_0.password,
+        a1_0.phone 
+    from
+        accounts a1_0 
+    where
+        a1_0.username=?
+18-12-2024 00:07:38.120 [http-nio-8081-exec-2] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.id,
+        r1_0.name 
+    from
+        authorities a1_0 
+    left join
+        roles r1_0 
+            on r1_0.name=a1_0.roles 
+    where
+        a1_0.username=?
+18-12-2024 00:07:38.122 [http-nio-8081-exec-2] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.roles,
+        a1_0.id,
+        a2_0.username,
+        a2_0.avatar,
+        a2_0.email,
+        a2_0.fullname,
+        a2_0.password,
+        a2_0.phone 
+    from
+        authorities a1_0 
+    left join
+        accounts a2_0 
+            on a2_0.username=a1_0.username 
+    where
+        a1_0.roles=?
+18-12-2024 00:07:38.126 [http-nio-8081-exec-2] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 00:07:38.130 [http-nio-8081-exec-2] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 00:07:38.130 [http-nio-8081-exec-2] [TechZone, ] INFO  v.c.t.c.customer.CartController.home - [CartController][home] [response] Show all
+18-12-2024 00:07:40.994 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        p1_0.id,
+        p1_0.category,
+        p1_0.date,
+        p1_0.description,
+        p1_0.name,
+        p1_0.photo,
+        p1_0.price,
+        p1_0.quantity 
+    from
+        products p1_0
+18-12-2024 00:07:40.998 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+18-12-2024 00:07:41.000 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+18-12-2024 00:07:41.002 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+18-12-2024 00:07:41.004 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        categories c1_0
+18-12-2024 00:07:41.005 [http-nio-8081-exec-1] [TechZone, ] INFO  v.c.t.c.customer.ProductController.home - [ProductController][home] [response] Find All Successfully!
+18-12-2024 00:07:43.035 [http-nio-8081-exec-9] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        p1_0.id,
+        c1_0.id,
+        c1_0.name,
+        p1_0.date,
+        p1_0.description,
+        p1_0.name,
+        p1_0.photo,
+        p1_0.price,
+        p1_0.quantity 
+    from
+        products p1_0 
+    left join
+        categories c1_0 
+            on c1_0.id=p1_0.category 
+    where
+        p1_0.id=?
+18-12-2024 00:07:43.038 [http-nio-8081-exec-9] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        p1_0.id,
+        p1_0.category,
+        p1_0.date,
+        p1_0.description,
+        p1_0.name,
+        p1_0.photo,
+        p1_0.price,
+        p1_0.quantity 
+    from
+        products p1_0 
+    where
+        p1_0.category=?
+18-12-2024 00:07:43.039 [http-nio-8081-exec-9] [TechZone, ] INFO  v.c.t.c.customer.ProductController.findById - [ProductController][findById] [response] Find By Id Successfully!
+18-12-2024 00:07:50.089 [http-nio-8081-exec-3] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.avatar,
+        a1_0.email,
+        a1_0.fullname,
+        a1_0.password,
+        a1_0.phone 
+    from
+        accounts a1_0 
+    where
+        a1_0.username=?
+18-12-2024 00:07:50.091 [http-nio-8081-exec-3] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.id,
+        r1_0.name 
+    from
+        authorities a1_0 
+    left join
+        roles r1_0 
+            on r1_0.name=a1_0.roles 
+    where
+        a1_0.username=?
+18-12-2024 00:07:50.092 [http-nio-8081-exec-3] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.roles,
+        a1_0.id,
+        a2_0.username,
+        a2_0.avatar,
+        a2_0.email,
+        a2_0.fullname,
+        a2_0.password,
+        a2_0.phone 
+    from
+        authorities a1_0 
+    left join
+        accounts a2_0 
+            on a2_0.username=a1_0.username 
+    where
+        a1_0.roles=?
+18-12-2024 00:07:50.094 [http-nio-8081-exec-3] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        p1_0.id,
+        c1_0.id,
+        c1_0.name,
+        p1_0.date,
+        p1_0.description,
+        p1_0.name,
+        p1_0.photo,
+        p1_0.price,
+        p1_0.quantity 
+    from
+        products p1_0 
+    left join
+        categories c1_0 
+            on c1_0.id=p1_0.category 
+    where
+        p1_0.id=?
+18-12-2024 00:07:50.098 [http-nio-8081-exec-3] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.products=? 
+        and c1_0.username=?
+18-12-2024 00:07:50.102 [http-nio-8081-exec-3] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    insert 
+    into
+        cart
+        (date, name, photo, price, products, quantity, total, username) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?) 
+    returning id
+18-12-2024 00:07:50.108 [http-nio-8081-exec-3] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 00:07:50.116 [http-nio-8081-exec-3] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    update
+        products 
+    set
+        category=?,
+        date=?,
+        description=?,
+        name=?,
+        photo=?,
+        price=?,
+        quantity=? 
+    where
+        id=?
+18-12-2024 00:07:50.120 [http-nio-8081-exec-3] [TechZone, ] INFO  v.c.t.c.customer.CartController.buy - [CartController][buy] [response] Buy Successfully!
+18-12-2024 00:07:50.124 [http-nio-8081-exec-7] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.avatar,
+        a1_0.email,
+        a1_0.fullname,
+        a1_0.password,
+        a1_0.phone 
+    from
+        accounts a1_0 
+    where
+        a1_0.username=?
+18-12-2024 00:07:50.125 [http-nio-8081-exec-7] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.id,
+        r1_0.name 
+    from
+        authorities a1_0 
+    left join
+        roles r1_0 
+            on r1_0.name=a1_0.roles 
+    where
+        a1_0.username=?
+18-12-2024 00:07:50.126 [http-nio-8081-exec-7] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.roles,
+        a1_0.id,
+        a2_0.username,
+        a2_0.avatar,
+        a2_0.email,
+        a2_0.fullname,
+        a2_0.password,
+        a2_0.phone 
+    from
+        authorities a1_0 
+    left join
+        accounts a2_0 
+            on a2_0.username=a1_0.username 
+    where
+        a1_0.roles=?
+18-12-2024 00:07:50.129 [http-nio-8081-exec-7] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 00:07:50.129 [http-nio-8081-exec-7] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        p1_0.id,
+        c1_0.id,
+        c1_0.name,
+        p1_0.date,
+        p1_0.description,
+        p1_0.name,
+        p1_0.photo,
+        p1_0.price,
+        p1_0.quantity 
+    from
+        products p1_0 
+    left join
+        categories c1_0 
+            on c1_0.id=p1_0.category 
+    where
+        p1_0.id=?
+18-12-2024 00:07:50.132 [http-nio-8081-exec-7] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 00:07:50.133 [http-nio-8081-exec-7] [TechZone, ] INFO  v.c.t.c.customer.CartController.home - [CartController][home] [response] Show all
+18-12-2024 00:08:09.156 [http-nio-8081-exec-8] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.avatar,
+        a1_0.email,
+        a1_0.fullname,
+        a1_0.password,
+        a1_0.phone 
+    from
+        accounts a1_0 
+    where
+        a1_0.username=?
+18-12-2024 00:08:09.157 [http-nio-8081-exec-8] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.id,
+        r1_0.name 
+    from
+        authorities a1_0 
+    left join
+        roles r1_0 
+            on r1_0.name=a1_0.roles 
+    where
+        a1_0.username=?
+18-12-2024 00:08:09.158 [http-nio-8081-exec-8] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.roles,
+        a1_0.id,
+        a2_0.username,
+        a2_0.avatar,
+        a2_0.email,
+        a2_0.fullname,
+        a2_0.password,
+        a2_0.phone 
+    from
+        authorities a1_0 
+    left join
+        accounts a2_0 
+            on a2_0.username=a1_0.username 
+    where
+        a1_0.roles=?
+18-12-2024 00:08:09.159 [http-nio-8081-exec-8] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        p1_0.id,
+        c2_0.id,
+        c2_0.name,
+        p1_0.date,
+        p1_0.description,
+        p1_0.name,
+        p1_0.photo,
+        p1_0.price,
+        p1_0.quantity,
+        c1_0.quantity,
+        c1_0.total,
+        u1_0.username,
+        u1_0.avatar,
+        u1_0.email,
+        u1_0.fullname,
+        u1_0.password,
+        u1_0.phone,
+        a1_0.username,
+        a1_0.id,
+        r1_0.name 
+    from
+        cart c1_0 
+    left join
+        products p1_0 
+            on p1_0.id=c1_0.products 
+    left join
+        categories c2_0 
+            on c2_0.id=p1_0.category 
+    left join
+        accounts u1_0 
+            on u1_0.username=c1_0.username 
+    left join
+        authorities a1_0 
+            on u1_0.username=a1_0.username 
+    left join
+        roles r1_0 
+            on r1_0.name=a1_0.roles 
+    where
+        c1_0.id=?
+18-12-2024 00:08:09.163 [http-nio-8081-exec-8] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    update
+        products 
+    set
+        category=?,
+        date=?,
+        description=?,
+        name=?,
+        photo=?,
+        price=?,
+        quantity=? 
+    where
+        id=?
+18-12-2024 00:08:09.164 [http-nio-8081-exec-8] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    update
+        cart 
+    set
+        date=?,
+        name=?,
+        photo=?,
+        price=?,
+        products=?,
+        quantity=?,
+        total=?,
+        username=? 
+    where
+        id=?
+18-12-2024 00:08:09.166 [http-nio-8081-exec-8] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 00:08:09.179 [http-nio-8081-exec-8] [TechZone, ] INFO  v.c.t.c.customer.CartController.update - [CartController][update] [response] Update Successfully!
+18-12-2024 00:08:09.182 [http-nio-8081-exec-10] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.avatar,
+        a1_0.email,
+        a1_0.fullname,
+        a1_0.password,
+        a1_0.phone 
+    from
+        accounts a1_0 
+    where
+        a1_0.username=?
+18-12-2024 00:08:09.184 [http-nio-8081-exec-10] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.id,
+        r1_0.name 
+    from
+        authorities a1_0 
+    left join
+        roles r1_0 
+            on r1_0.name=a1_0.roles 
+    where
+        a1_0.username=?
+18-12-2024 00:08:09.185 [http-nio-8081-exec-10] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.roles,
+        a1_0.id,
+        a2_0.username,
+        a2_0.avatar,
+        a2_0.email,
+        a2_0.fullname,
+        a2_0.password,
+        a2_0.phone 
+    from
+        authorities a1_0 
+    left join
+        accounts a2_0 
+            on a2_0.username=a1_0.username 
+    where
+        a1_0.roles=?
+18-12-2024 00:08:09.188 [http-nio-8081-exec-10] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 00:08:09.189 [http-nio-8081-exec-10] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        p1_0.id,
+        c1_0.id,
+        c1_0.name,
+        p1_0.date,
+        p1_0.description,
+        p1_0.name,
+        p1_0.photo,
+        p1_0.price,
+        p1_0.quantity 
+    from
+        products p1_0 
+    left join
+        categories c1_0 
+            on c1_0.id=p1_0.category 
+    where
+        p1_0.id=?
+18-12-2024 00:08:09.192 [http-nio-8081-exec-10] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 00:08:09.194 [http-nio-8081-exec-10] [TechZone, ] INFO  v.c.t.c.customer.CartController.home - [CartController][home] [response] Show all
+18-12-2024 00:08:20.922 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.avatar,
+        a1_0.email,
+        a1_0.fullname,
+        a1_0.password,
+        a1_0.phone 
+    from
+        accounts a1_0 
+    where
+        a1_0.username=?
+18-12-2024 00:08:20.924 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.id,
+        r1_0.name 
+    from
+        authorities a1_0 
+    left join
+        roles r1_0 
+            on r1_0.name=a1_0.roles 
+    where
+        a1_0.username=?
+18-12-2024 00:08:20.925 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.roles,
+        a1_0.id,
+        a2_0.username,
+        a2_0.avatar,
+        a2_0.email,
+        a2_0.fullname,
+        a2_0.password,
+        a2_0.phone 
+    from
+        authorities a1_0 
+    left join
+        accounts a2_0 
+            on a2_0.username=a1_0.username 
+    where
+        a1_0.roles=?
+18-12-2024 00:08:20.928 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 00:08:20.928 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        p1_0.id,
+        c1_0.id,
+        c1_0.name,
+        p1_0.date,
+        p1_0.description,
+        p1_0.name,
+        p1_0.photo,
+        p1_0.price,
+        p1_0.quantity 
+    from
+        products p1_0 
+    left join
+        categories c1_0 
+            on c1_0.id=p1_0.category 
+    where
+        p1_0.id=?
+18-12-2024 00:08:29.529 [http-nio-8081-exec-4] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.avatar,
+        a1_0.email,
+        a1_0.fullname,
+        a1_0.password,
+        a1_0.phone,
+        a2_0.username,
+        a2_0.id,
+        r1_0.name 
+    from
+        accounts a1_0 
+    left join
+        authorities a2_0 
+            on a1_0.username=a2_0.username 
+    left join
+        roles r1_0 
+            on r1_0.name=a2_0.roles 
+    where
+        a1_0.username=?
+18-12-2024 00:08:29.530 [http-nio-8081-exec-4] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.roles,
+        a1_0.id,
+        a2_0.username,
+        a2_0.avatar,
+        a2_0.email,
+        a2_0.fullname,
+        a2_0.password,
+        a2_0.phone 
+    from
+        authorities a1_0 
+    left join
+        accounts a2_0 
+            on a2_0.username=a1_0.username 
+    where
+        a1_0.roles=?
+18-12-2024 00:08:29.533 [http-nio-8081-exec-4] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 00:08:29.534 [http-nio-8081-exec-4] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        p1_0.id,
+        c1_0.id,
+        c1_0.name,
+        p1_0.date,
+        p1_0.description,
+        p1_0.name,
+        p1_0.photo,
+        p1_0.price,
+        p1_0.quantity 
+    from
+        products p1_0 
+    left join
+        categories c1_0 
+            on c1_0.id=p1_0.category 
+    where
+        p1_0.id=?
+18-12-2024 00:08:29.537 [http-nio-8081-exec-4] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 00:08:29.541 [http-nio-8081-exec-4] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 00:08:29.542 [http-nio-8081-exec-4] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 00:08:29.544 [http-nio-8081-exec-4] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    insert 
+    into
+        payments
+        (username, address, amount, date, email, fullname, method, phone) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?) 
+    returning id
+18-12-2024 00:08:29.549 [http-nio-8081-exec-4] [TechZone, ] INFO  v.c.t.c.customer.PaymentController.pay - [PaymentController][pay] [response] Payment Successfully!
+18-12-2024 00:08:29.555 [http-nio-8081-exec-3] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.avatar,
+        a1_0.email,
+        a1_0.fullname,
+        a1_0.password,
+        a1_0.phone,
+        a2_0.username,
+        a2_0.id,
+        r1_0.name 
+    from
+        accounts a1_0 
+    left join
+        authorities a2_0 
+            on a1_0.username=a2_0.username 
+    left join
+        roles r1_0 
+            on r1_0.name=a2_0.roles 
+    where
+        a1_0.username=?
+18-12-2024 00:08:29.556 [http-nio-8081-exec-3] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.roles,
+        a1_0.id,
+        a2_0.username,
+        a2_0.avatar,
+        a2_0.email,
+        a2_0.fullname,
+        a2_0.password,
+        a2_0.phone 
+    from
+        authorities a1_0 
+    left join
+        accounts a2_0 
+            on a2_0.username=a1_0.username 
+    where
+        a1_0.roles=?
+18-12-2024 00:08:29.558 [http-nio-8081-exec-3] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 00:08:29.559 [http-nio-8081-exec-3] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        p1_0.id,
+        c1_0.id,
+        c1_0.name,
+        p1_0.date,
+        p1_0.description,
+        p1_0.name,
+        p1_0.photo,
+        p1_0.price,
+        p1_0.quantity 
+    from
+        products p1_0 
+    left join
+        categories c1_0 
+            on c1_0.id=p1_0.category 
+    where
+        p1_0.id=?
+18-12-2024 00:08:29.563 [http-nio-8081-exec-3] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        p1_0.id,
+        p1_0.username,
+        p1_0.address,
+        p1_0.amount,
+        p1_0.date,
+        p1_0.email,
+        p1_0.fullname,
+        p1_0.method,
+        p1_0.phone 
+    from
+        payments p1_0 
+    where
+        p1_0.username=?
+18-12-2024 00:08:29.567 [http-nio-8081-exec-3] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 00:08:29.569 [http-nio-8081-exec-3] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 00:08:29.571 [http-nio-8081-exec-3] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    insert 
+    into
+        orders
+        (username, date, payments, status, total) 
+    values
+        (?, ?, ?, ?, ?) 
+    returning id
+18-12-2024 00:08:29.573 [http-nio-8081-exec-3] [TechZone, ] WARN  o.h.e.jdbc.spi.SqlExceptionHelper.logExceptions - SQL Error: 0, SQLState: 42703
+18-12-2024 00:08:29.573 [http-nio-8081-exec-3] [TechZone, ] ERROR o.h.e.jdbc.spi.SqlExceptionHelper.logExceptions - ERROR: column "payments" of relation "orders" does not exist
+  Position: 35
+18-12-2024 00:08:29.574 [http-nio-8081-exec-3] [TechZone, ] ERROR v.c.t.c.customer.OrderController.buy - [OrderController][buy] [error] could not execute statement [ERROR: column "payments" of relation "orders" does not exist
+  Position: 35] [insert into orders (username,date,payments,status,total) values (?,?,?,?,?) returning id]; SQL [insert into orders (username,date,payments,status,total) values (?,?,?,?,?) returning id]
+org.springframework.dao.InvalidDataAccessResourceUsageException: could not execute statement [ERROR: column "payments" of relation "orders" does not exist
+  Position: 35] [insert into orders (username,date,payments,status,total) values (?,?,?,?,?) returning id]; SQL [insert into orders (username,date,payments,status,total) values (?,?,?,?,?) returning id]
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.convertHibernateAccessException(HibernateJpaDialect.java:277)
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.translateExceptionIfPossible(HibernateJpaDialect.java:241)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.translateExceptionIfPossible(AbstractEntityManagerFactoryBean.java:550)
+	at org.springframework.dao.support.ChainedPersistenceExceptionTranslator.translateExceptionIfPossible(ChainedPersistenceExceptionTranslator.java:61)
+	at org.springframework.dao.support.DataAccessUtils.translateIfNecessary(DataAccessUtils.java:335)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:160)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:165)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:223)
+	at jdk.proxy4/jdk.proxy4.$Proxy135.save(Unknown Source)
+	at vn.com.techzone.service.OrderService.save(OrderService.java:54)
+	at vn.com.techzone.controller.customer.OrderController.buy(OrderController.java:78)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.rememberme.RememberMeAuthenticationFilter.doFilter(RememberMeAuthenticationFilter.java:110)
+	at org.springframework.security.web.authentication.rememberme.RememberMeAuthenticationFilter.doFilter(RememberMeAuthenticationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:227)
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:221)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:230)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:352)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:268)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:384)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1570)
+Caused by: org.hibernate.exception.SQLGrammarException: could not execute statement [ERROR: column "payments" of relation "orders" does not exist
+  Position: 35] [insert into orders (username,date,payments,status,total) values (?,?,?,?,?) returning id]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:91)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.execute(ResultSetReturnImpl.java:145)
+	at org.hibernate.id.insert.InsertReturningDelegate.executeAndExtractReturning(InsertReturningDelegate.java:96)
+	at org.hibernate.id.insert.AbstractReturningDelegate.performMutation(AbstractReturningDelegate.java:58)
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorSingleNonBatched.performNonBatchedOperations(MutationExecutorSingleNonBatched.java:47)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:55)
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.doStaticInserts(InsertCoordinatorStandard.java:194)
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.coordinateInsert(InsertCoordinatorStandard.java:132)
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.insert(InsertCoordinatorStandard.java:95)
+	at org.hibernate.action.internal.EntityIdentityInsertAction.execute(EntityIdentityInsertAction.java:85)
+	at org.hibernate.engine.spi.ActionQueue.execute(ActionQueue.java:671)
+	at org.hibernate.engine.spi.ActionQueue.addResolvedEntityInsertAction(ActionQueue.java:292)
+	at org.hibernate.engine.spi.ActionQueue.addInsertAction(ActionQueue.java:273)
+	at org.hibernate.engine.spi.ActionQueue.addAction(ActionQueue.java:323)
+	at org.hibernate.event.internal.AbstractSaveEventListener.addInsertAction(AbstractSaveEventListener.java:391)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSaveOrReplicate(AbstractSaveEventListener.java:305)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSave(AbstractSaveEventListener.java:224)
+	at org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:137)
+	at org.hibernate.event.internal.DefaultPersistEventListener.entityIsTransient(DefaultPersistEventListener.java:175)
+	at org.hibernate.event.internal.DefaultPersistEventListener.persist(DefaultPersistEventListener.java:93)
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:77)
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:54)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.firePersist(SessionImpl.java:757)
+	at org.hibernate.internal.SessionImpl.persist(SessionImpl.java:741)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.orm.jpa.ExtendedEntityManagerCreator$ExtendedEntityManagerInvocationHandler.invoke(ExtendedEntityManagerCreator.java:364)
+	at jdk.proxy4/jdk.proxy4.$Proxy123.persist(Unknown Source)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.orm.jpa.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler.invoke(SharedEntityManagerCreator.java:319)
+	at jdk.proxy4/jdk.proxy4.$Proxy123.persist(Unknown Source)
+	at org.springframework.data.jpa.repository.support.SimpleJpaRepository.save(SimpleJpaRepository.java:626)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:355)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker$RepositoryFragmentMethodInvoker.lambda$new$0(RepositoryMethodInvoker.java:277)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.doInvoke(RepositoryMethodInvoker.java:170)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.invoke(RepositoryMethodInvoker.java:158)
+	at org.springframework.data.repository.core.support.RepositoryComposition$RepositoryFragments.invoke(RepositoryComposition.java:516)
+	at org.springframework.data.repository.core.support.RepositoryComposition.invoke(RepositoryComposition.java:285)
+	at org.springframework.data.repository.core.support.RepositoryFactorySupport$ImplementationMethodExecutionInterceptor.invoke(RepositoryFactorySupport.java:628)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.doInvoke(QueryExecutorMethodInterceptor.java:173)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.invoke(QueryExecutorMethodInterceptor.java:148)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.data.projection.DefaultMethodInvokingMethodInterceptor.invoke(DefaultMethodInvokingMethodInterceptor.java:70)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:379)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:138)
+	... 104 common frames omitted
+Caused by: org.postgresql.util.PSQLException: ERROR: column "payments" of relation "orders" does not exist
+  Position: 35
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2733)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2420)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:372)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:517)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:434)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.execute(PgPreparedStatement.java:180)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.execute(ResultSetReturnImpl.java:129)
+	... 155 common frames omitted
+18-12-2024 00:08:29.577 [http-nio-8081-exec-10] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.avatar,
+        a1_0.email,
+        a1_0.fullname,
+        a1_0.password,
+        a1_0.phone,
+        a2_0.username,
+        a2_0.id,
+        r1_0.name 
+    from
+        accounts a1_0 
+    left join
+        authorities a2_0 
+            on a1_0.username=a2_0.username 
+    left join
+        roles r1_0 
+            on r1_0.name=a2_0.roles 
+    where
+        a1_0.username=?
+18-12-2024 00:08:29.579 [http-nio-8081-exec-10] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.roles,
+        a1_0.id,
+        a2_0.username,
+        a2_0.avatar,
+        a2_0.email,
+        a2_0.fullname,
+        a2_0.password,
+        a2_0.phone 
+    from
+        authorities a1_0 
+    left join
+        accounts a2_0 
+            on a2_0.username=a1_0.username 
+    where
+        a1_0.roles=?
+18-12-2024 00:08:29.581 [http-nio-8081-exec-10] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        o1_0.id,
+        o1_0.username,
+        o1_0.date,
+        o1_0.payments,
+        o1_0.status,
+        o1_0.total 
+    from
+        orders o1_0 
+    where
+        o1_0.username=?
+18-12-2024 00:08:29.582 [http-nio-8081-exec-10] [TechZone, ] WARN  o.h.e.jdbc.spi.SqlExceptionHelper.logExceptions - SQL Error: 0, SQLState: 42703
+18-12-2024 00:08:29.582 [http-nio-8081-exec-10] [TechZone, ] ERROR o.h.e.jdbc.spi.SqlExceptionHelper.logExceptions - ERROR: column o1_0.payments does not exist
+  Position: 40
+18-12-2024 00:08:29.582 [http-nio-8081-exec-10] [TechZone, ] ERROR v.c.t.c.customer.OrderController.home - [OrderController][home] [error] JDBC exception executing SQL [select o1_0.id,o1_0.username,o1_0.date,o1_0.payments,o1_0.status,o1_0.total from orders o1_0 where o1_0.username=?] [ERROR: column o1_0.payments does not exist
+  Position: 40] [n/a]; SQL [n/a]
+org.springframework.dao.InvalidDataAccessResourceUsageException: JDBC exception executing SQL [select o1_0.id,o1_0.username,o1_0.date,o1_0.payments,o1_0.status,o1_0.total from orders o1_0 where o1_0.username=?] [ERROR: column o1_0.payments does not exist
+  Position: 40] [n/a]; SQL [n/a]
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.convertHibernateAccessException(HibernateJpaDialect.java:277)
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.translateExceptionIfPossible(HibernateJpaDialect.java:241)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.translateExceptionIfPossible(AbstractEntityManagerFactoryBean.java:550)
+	at org.springframework.dao.support.ChainedPersistenceExceptionTranslator.translateExceptionIfPossible(ChainedPersistenceExceptionTranslator.java:61)
+	at org.springframework.dao.support.DataAccessUtils.translateIfNecessary(DataAccessUtils.java:335)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:160)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:136)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:223)
+	at jdk.proxy4/jdk.proxy4.$Proxy135.findByAccounts(Unknown Source)
+	at vn.com.techzone.service.OrderService.findByAccount(OrderService.java:39)
+	at vn.com.techzone.controller.customer.OrderController.home(OrderController.java:49)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.rememberme.RememberMeAuthenticationFilter.doFilter(RememberMeAuthenticationFilter.java:110)
+	at org.springframework.security.web.authentication.rememberme.RememberMeAuthenticationFilter.doFilter(RememberMeAuthenticationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:227)
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:221)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:230)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:352)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:268)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:384)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1570)
+Caused by: org.hibernate.exception.SQLGrammarException: JDBC exception executing SQL [select o1_0.id,o1_0.username,o1_0.date,o1_0.payments,o1_0.status,o1_0.total from orders o1_0 where o1_0.username=?] [ERROR: column o1_0.payments does not exist
+  Position: 40] [n/a]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:91)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:94)
+	at org.hibernate.sql.results.jdbc.internal.DeferredResultSetAccess.executeQuery(DeferredResultSetAccess.java:264)
+	at org.hibernate.sql.results.jdbc.internal.DeferredResultSetAccess.getResultSet(DeferredResultSetAccess.java:167)
+	at org.hibernate.sql.results.jdbc.internal.JdbcValuesResultSetImpl.advanceNext(JdbcValuesResultSetImpl.java:265)
+	at org.hibernate.sql.results.jdbc.internal.JdbcValuesResultSetImpl.processNext(JdbcValuesResultSetImpl.java:145)
+	at org.hibernate.sql.results.jdbc.internal.AbstractJdbcValues.next(AbstractJdbcValues.java:19)
+	at org.hibernate.sql.results.internal.RowProcessingStateStandardImpl.next(RowProcessingStateStandardImpl.java:67)
+	at org.hibernate.sql.results.spi.ListResultsConsumer.consume(ListResultsConsumer.java:204)
+	at org.hibernate.sql.results.spi.ListResultsConsumer.consume(ListResultsConsumer.java:33)
+	at org.hibernate.sql.exec.internal.JdbcSelectExecutorStandardImpl.doExecuteQuery(JdbcSelectExecutorStandardImpl.java:211)
+	at org.hibernate.sql.exec.internal.JdbcSelectExecutorStandardImpl.executeQuery(JdbcSelectExecutorStandardImpl.java:83)
+	at org.hibernate.sql.exec.spi.JdbcSelectExecutor.list(JdbcSelectExecutor.java:76)
+	at org.hibernate.sql.exec.spi.JdbcSelectExecutor.list(JdbcSelectExecutor.java:65)
+	at org.hibernate.query.sqm.internal.ConcreteSqmSelectQueryPlan.lambda$new$2(ConcreteSqmSelectQueryPlan.java:139)
+	at org.hibernate.query.sqm.internal.ConcreteSqmSelectQueryPlan.withCacheableSqmInterpretation(ConcreteSqmSelectQueryPlan.java:382)
+	at org.hibernate.query.sqm.internal.ConcreteSqmSelectQueryPlan.performList(ConcreteSqmSelectQueryPlan.java:302)
+	at org.hibernate.query.sqm.internal.QuerySqmImpl.doList(QuerySqmImpl.java:526)
+	at org.hibernate.query.spi.AbstractSelectionQuery.list(AbstractSelectionQuery.java:423)
+	at org.hibernate.query.Query.getResultList(Query.java:120)
+	at org.springframework.data.jpa.repository.query.JpaQueryExecution$CollectionExecution.doExecute(JpaQueryExecution.java:129)
+	at org.springframework.data.jpa.repository.query.JpaQueryExecution.execute(JpaQueryExecution.java:92)
+	at org.springframework.data.jpa.repository.query.AbstractJpaQuery.doExecute(AbstractJpaQuery.java:152)
+	at org.springframework.data.jpa.repository.query.AbstractJpaQuery.execute(AbstractJpaQuery.java:140)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.doInvoke(RepositoryMethodInvoker.java:170)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.invoke(RepositoryMethodInvoker.java:158)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.doInvoke(QueryExecutorMethodInterceptor.java:169)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.invoke(QueryExecutorMethodInterceptor.java:148)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.data.projection.DefaultMethodInvokingMethodInterceptor.invoke(DefaultMethodInvokingMethodInterceptor.java:70)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:379)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:138)
+	... 104 common frames omitted
+Caused by: org.postgresql.util.PSQLException: ERROR: column o1_0.payments does not exist
+  Position: 40
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2733)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2420)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:372)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:517)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:434)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.hibernate.sql.results.jdbc.internal.DeferredResultSetAccess.executeQuery(DeferredResultSetAccess.java:246)
+	... 136 common frames omitted
+18-12-2024 10:04:50.350 [restartedMain] [TechZone, ] INFO  vn.com.techzone.TechZoneApplication.logStarting - Starting TechZoneApplication using Java 22.0.2 with PID 15656 (C:\Users\ADMIN\Downloads\Graduation Project\TechZone\target\classes started by ADMIN in C:\Users\ADMIN\Downloads\Graduation Project)
+18-12-2024 10:04:50.352 [restartedMain] [TechZone, ] INFO  vn.com.techzone.TechZoneApplication.logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+18-12-2024 10:04:50.391 [restartedMain] [TechZone, ] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor.logTo - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+18-12-2024 10:04:50.392 [restartedMain] [TechZone, ] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor.logTo - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+18-12-2024 10:04:51.154 [restartedMain] [TechZone, ] INFO  o.s.d.r.c.RepositoryConfigurationDelegate.registerRepositoriesIn - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+18-12-2024 10:04:51.232 [restartedMain] [TechZone, ] INFO  o.s.d.r.c.RepositoryConfigurationDelegate.registerRepositoriesIn - Finished Spring Data repository scanning in 71 ms. Found 9 JPA repository interfaces.
+18-12-2024 10:04:51.731 [restartedMain] [TechZone, ] INFO  o.s.b.w.e.tomcat.TomcatWebServer.initialize - Tomcat initialized with port 8081 (http)
+18-12-2024 10:04:51.741 [restartedMain] [TechZone, ] INFO  o.a.coyote.http11.Http11NioProtocol.log - Initializing ProtocolHandler ["http-nio-8081"]
+18-12-2024 10:04:51.744 [restartedMain] [TechZone, ] INFO  o.a.catalina.core.StandardService.log - Starting service [Tomcat]
+18-12-2024 10:04:51.744 [restartedMain] [TechZone, ] INFO  o.a.catalina.core.StandardEngine.log - Starting Servlet engine: [Apache Tomcat/10.1.30]
+18-12-2024 10:04:51.794 [restartedMain] [TechZone, ] INFO  o.a.c.c.C.[Tomcat].[localhost].[/].log - Initializing Spring embedded WebApplicationContext
+18-12-2024 10:04:51.794 [restartedMain] [TechZone, ] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext.prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 1402 ms
+18-12-2024 10:04:51.933 [restartedMain] [TechZone, ] INFO  o.h.jpa.internal.util.LogHelper.logPersistenceUnitInformation - HHH000204: Processing PersistenceUnitInfo [name: default]
+18-12-2024 10:04:52.001 [restartedMain] [TechZone, ] INFO  org.hibernate.Version.logVersion - HHH000412: Hibernate ORM core version 6.5.3.Final
+18-12-2024 10:04:52.053 [restartedMain] [TechZone, ] INFO  o.h.c.i.RegionFactoryInitiator.initiateService - HHH000026: Second-level cache disabled
+18-12-2024 10:04:52.310 [restartedMain] [TechZone, ] INFO  o.s.o.j.p.SpringPersistenceUnitInfo.addTransformer - No LoadTimeWeaver setup: ignoring JPA class transformer
+18-12-2024 10:04:52.335 [restartedMain] [TechZone, ] INFO  com.zaxxer.hikari.HikariDataSource.getConnection - HikariPool-1 - Starting...
+18-12-2024 10:04:52.496 [restartedMain] [TechZone, ] INFO  com.zaxxer.hikari.pool.HikariPool.checkFailFast - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3d505d0c
+18-12-2024 10:04:52.497 [restartedMain] [TechZone, ] INFO  com.zaxxer.hikari.HikariDataSource.getConnection - HikariPool-1 - Start completed.
+18-12-2024 10:04:52.546 [restartedMain] [TechZone, ] WARN  org.hibernate.orm.deprecation.constructDialect - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+18-12-2024 10:04:53.427 [restartedMain] [TechZone, ] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator.initiateService - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+18-12-2024 10:04:53.431 [restartedMain] [TechZone, ] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean.buildNativeEntityManagerFactory - Initialized JPA EntityManagerFactory for persistence unit 'default'
+18-12-2024 10:04:53.789 [restartedMain] [TechZone, ] INFO  o.s.d.j.r.query.QueryEnhancerFactory.<clinit> - Hibernate is in classpath; If applicable, HQL parser will be used.
+18-12-2024 10:04:54.245 [restartedMain] [TechZone, ] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration.openEntityManagerInViewInterceptor - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+18-12-2024 10:04:54.266 [restartedMain] [TechZone, ] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer.configure - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+18-12-2024 10:04:54.713 [restartedMain] [TechZone, ] INFO  o.s.b.d.a.OptionalLiveReloadServer.startServer - LiveReload server is running on port 35729
+18-12-2024 10:04:54.731 [restartedMain] [TechZone, ] INFO  o.a.coyote.http11.Http11NioProtocol.log - Starting ProtocolHandler ["http-nio-8081"]
+18-12-2024 10:04:54.750 [restartedMain] [TechZone, ] INFO  o.s.b.w.e.tomcat.TomcatWebServer.start - Tomcat started on port 8081 (http) with context path '/'
+18-12-2024 10:04:54.758 [restartedMain] [TechZone, ] INFO  vn.com.techzone.TechZoneApplication.logStarted - Started TechZoneApplication in 4.856 seconds (process running for 5.656)
+18-12-2024 10:05:12.508 [http-nio-8081-exec-1] [TechZone, ] INFO  o.a.c.c.C.[Tomcat].[localhost].[/].log - Initializing Spring DispatcherServlet 'dispatcherServlet'
+18-12-2024 10:05:12.508 [http-nio-8081-exec-1] [TechZone, ] INFO  o.s.web.servlet.DispatcherServlet.initServletBean - Initializing Servlet 'dispatcherServlet'
+18-12-2024 10:05:12.510 [http-nio-8081-exec-1] [TechZone, ] INFO  o.s.web.servlet.DispatcherServlet.initServletBean - Completed initialization in 1 ms
+18-12-2024 10:05:12.622 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        p1_0.id,
+        p1_0.category,
+        p1_0.date,
+        p1_0.description,
+        p1_0.name,
+        p1_0.photo,
+        p1_0.price,
+        p1_0.quantity 
+    from
+        products p1_0
+18-12-2024 10:05:12.647 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+18-12-2024 10:05:12.659 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+18-12-2024 10:05:12.661 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+18-12-2024 10:05:12.699 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        categories c1_0
+18-12-2024 10:05:12.702 [http-nio-8081-exec-1] [TechZone, ] INFO  v.c.t.c.customer.ProductController.home - [ProductController][home] [response] Find All Successfully!
+18-12-2024 10:05:20.819 [http-nio-8081-exec-8] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.avatar,
+        a1_0.email,
+        a1_0.fullname,
+        a1_0.password,
+        a1_0.phone,
+        a2_0.username,
+        a2_0.id,
+        r1_0.name 
+    from
+        accounts a1_0 
+    left join
+        authorities a2_0 
+            on a1_0.username=a2_0.username 
+    left join
+        roles r1_0 
+            on r1_0.name=a2_0.roles 
+    where
+        a1_0.username=?
+18-12-2024 10:05:20.831 [http-nio-8081-exec-8] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.roles,
+        a1_0.id,
+        a2_0.username,
+        a2_0.avatar,
+        a2_0.email,
+        a2_0.fullname,
+        a2_0.password,
+        a2_0.phone 
+    from
+        authorities a1_0 
+    left join
+        accounts a2_0 
+            on a2_0.username=a1_0.username 
+    where
+        a1_0.roles=?
+18-12-2024 10:05:20.945 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        p1_0.id,
+        p1_0.category,
+        p1_0.date,
+        p1_0.description,
+        p1_0.name,
+        p1_0.photo,
+        p1_0.price,
+        p1_0.quantity 
+    from
+        products p1_0
+18-12-2024 10:05:20.946 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+18-12-2024 10:05:20.949 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+18-12-2024 10:05:20.950 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+18-12-2024 10:05:20.959 [http-nio-8081-exec-1] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        categories c1_0
+18-12-2024 10:05:20.961 [http-nio-8081-exec-1] [TechZone, ] INFO  v.c.t.c.customer.ProductController.home - [ProductController][home] [response] Find All Successfully!
+18-12-2024 10:05:35.848 [http-nio-8081-exec-4] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        p1_0.id,
+        c1_0.id,
+        c1_0.name,
+        p1_0.date,
+        p1_0.description,
+        p1_0.name,
+        p1_0.photo,
+        p1_0.price,
+        p1_0.quantity 
+    from
+        products p1_0 
+    left join
+        categories c1_0 
+            on c1_0.id=p1_0.category 
+    where
+        p1_0.id=?
+18-12-2024 10:05:35.868 [http-nio-8081-exec-4] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        p1_0.id,
+        p1_0.category,
+        p1_0.date,
+        p1_0.description,
+        p1_0.name,
+        p1_0.photo,
+        p1_0.price,
+        p1_0.quantity 
+    from
+        products p1_0 
+    where
+        p1_0.category=?
+18-12-2024 10:05:35.874 [http-nio-8081-exec-4] [TechZone, ] INFO  v.c.t.c.customer.ProductController.findById - [ProductController][findById] [response] Find By Id Successfully!
+18-12-2024 10:05:38.727 [http-nio-8081-exec-8] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        p1_0.id,
+        p1_0.category,
+        p1_0.date,
+        p1_0.description,
+        p1_0.name,
+        p1_0.photo,
+        p1_0.price,
+        p1_0.quantity 
+    from
+        products p1_0
+18-12-2024 10:05:38.729 [http-nio-8081-exec-8] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+18-12-2024 10:05:38.731 [http-nio-8081-exec-8] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+18-12-2024 10:05:38.733 [http-nio-8081-exec-8] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+18-12-2024 10:05:38.740 [http-nio-8081-exec-8] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        categories c1_0
+18-12-2024 10:05:38.741 [http-nio-8081-exec-8] [TechZone, ] INFO  v.c.t.c.customer.ProductController.home - [ProductController][home] [response] Find All Successfully!
+18-12-2024 10:05:40.934 [http-nio-8081-exec-2] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.avatar,
+        a1_0.email,
+        a1_0.fullname,
+        a1_0.password,
+        a1_0.phone 
+    from
+        accounts a1_0 
+    where
+        a1_0.username=?
+18-12-2024 10:05:40.936 [http-nio-8081-exec-2] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.id,
+        r1_0.name 
+    from
+        authorities a1_0 
+    left join
+        roles r1_0 
+            on r1_0.name=a1_0.roles 
+    where
+        a1_0.username=?
+18-12-2024 10:05:40.938 [http-nio-8081-exec-2] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.roles,
+        a1_0.id,
+        a2_0.username,
+        a2_0.avatar,
+        a2_0.email,
+        a2_0.fullname,
+        a2_0.password,
+        a2_0.phone 
+    from
+        authorities a1_0 
+    left join
+        accounts a2_0 
+            on a2_0.username=a1_0.username 
+    where
+        a1_0.roles=?
+18-12-2024 10:05:40.966 [http-nio-8081-exec-2] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 10:05:40.969 [http-nio-8081-exec-2] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        p1_0.id,
+        c1_0.id,
+        c1_0.name,
+        p1_0.date,
+        p1_0.description,
+        p1_0.name,
+        p1_0.photo,
+        p1_0.price,
+        p1_0.quantity 
+    from
+        products p1_0 
+    left join
+        categories c1_0 
+            on c1_0.id=p1_0.category 
+    where
+        p1_0.id=?
+18-12-2024 10:05:40.977 [http-nio-8081-exec-2] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 10:05:40.979 [http-nio-8081-exec-2] [TechZone, ] INFO  v.c.t.c.customer.CartController.home - [CartController][home] [response] Show all
+18-12-2024 10:05:52.515 [http-nio-8081-exec-4] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        p1_0.id,
+        c2_0.id,
+        c2_0.name,
+        p1_0.date,
+        p1_0.description,
+        p1_0.name,
+        p1_0.photo,
+        p1_0.price,
+        p1_0.quantity,
+        c1_0.quantity,
+        c1_0.total,
+        u1_0.username,
+        u1_0.avatar,
+        u1_0.email,
+        u1_0.fullname,
+        u1_0.password,
+        u1_0.phone,
+        a1_0.username,
+        a1_0.id,
+        r1_0.name 
+    from
+        cart c1_0 
+    left join
+        products p1_0 
+            on p1_0.id=c1_0.products 
+    left join
+        categories c2_0 
+            on c2_0.id=p1_0.category 
+    left join
+        accounts u1_0 
+            on u1_0.username=c1_0.username 
+    left join
+        authorities a1_0 
+            on u1_0.username=a1_0.username 
+    left join
+        roles r1_0 
+            on r1_0.name=a1_0.roles 
+    where
+        c1_0.id=?
+18-12-2024 10:05:52.517 [http-nio-8081-exec-4] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.roles,
+        a1_0.id,
+        a2_0.username,
+        a2_0.avatar,
+        a2_0.email,
+        a2_0.fullname,
+        a2_0.password,
+        a2_0.phone 
+    from
+        authorities a1_0 
+    left join
+        accounts a2_0 
+            on a2_0.username=a1_0.username 
+    where
+        a1_0.roles=?
+18-12-2024 10:05:52.551 [http-nio-8081-exec-4] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    update
+        products 
+    set
+        category=?,
+        date=?,
+        description=?,
+        name=?,
+        photo=?,
+        price=?,
+        quantity=? 
+    where
+        id=?
+18-12-2024 10:05:52.561 [http-nio-8081-exec-4] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    delete 
+    from
+        cart 
+    where
+        id=?
+18-12-2024 10:05:52.565 [http-nio-8081-exec-4] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0
+18-12-2024 10:05:52.566 [http-nio-8081-exec-4] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        p1_0.id,
+        c1_0.id,
+        c1_0.name,
+        p1_0.date,
+        p1_0.description,
+        p1_0.name,
+        p1_0.photo,
+        p1_0.price,
+        p1_0.quantity 
+    from
+        products p1_0 
+    left join
+        categories c1_0 
+            on c1_0.id=p1_0.category 
+    where
+        p1_0.id=?
+18-12-2024 10:05:52.568 [http-nio-8081-exec-4] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.avatar,
+        a1_0.email,
+        a1_0.fullname,
+        a1_0.password,
+        a1_0.phone,
+        a2_0.username,
+        a2_0.id,
+        r1_0.name 
+    from
+        accounts a1_0 
+    left join
+        authorities a2_0 
+            on a1_0.username=a2_0.username 
+    left join
+        roles r1_0 
+            on r1_0.name=a2_0.roles 
+    where
+        a1_0.username=?
+18-12-2024 10:05:52.570 [http-nio-8081-exec-4] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.roles,
+        a1_0.id,
+        a2_0.username,
+        a2_0.avatar,
+        a2_0.email,
+        a2_0.fullname,
+        a2_0.password,
+        a2_0.phone 
+    from
+        authorities a1_0 
+    left join
+        accounts a2_0 
+            on a2_0.username=a1_0.username 
+    where
+        a1_0.roles=?
+18-12-2024 10:05:52.574 [http-nio-8081-exec-4] [TechZone, ] INFO  v.c.t.c.customer.CartController.remove - [CartController][remove] [response] Remove Successfully!
+18-12-2024 10:05:52.579 [http-nio-8081-exec-7] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.avatar,
+        a1_0.email,
+        a1_0.fullname,
+        a1_0.password,
+        a1_0.phone 
+    from
+        accounts a1_0 
+    where
+        a1_0.username=?
+18-12-2024 10:05:52.580 [http-nio-8081-exec-7] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.username,
+        a1_0.id,
+        r1_0.name 
+    from
+        authorities a1_0 
+    left join
+        roles r1_0 
+            on r1_0.name=a1_0.roles 
+    where
+        a1_0.username=?
+18-12-2024 10:05:52.582 [http-nio-8081-exec-7] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        a1_0.roles,
+        a1_0.id,
+        a2_0.username,
+        a2_0.avatar,
+        a2_0.email,
+        a2_0.fullname,
+        a2_0.password,
+        a2_0.phone 
+    from
+        authorities a1_0 
+    left join
+        accounts a2_0 
+            on a2_0.username=a1_0.username 
+    where
+        a1_0.roles=?
+18-12-2024 10:05:52.585 [http-nio-8081-exec-7] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 10:05:52.587 [http-nio-8081-exec-7] [TechZone, ] DEBUG org.hibernate.SQL.logStatement - 
+    select
+        c1_0.id,
+        c1_0.date,
+        c1_0.name,
+        c1_0.photo,
+        c1_0.price,
+        c1_0.products,
+        c1_0.quantity,
+        c1_0.total,
+        c1_0.username 
+    from
+        cart c1_0 
+    where
+        c1_0.username=?
+18-12-2024 10:05:52.589 [http-nio-8081-exec-7] [TechZone, ] INFO  v.c.t.c.customer.CartController.home - [CartController][home] [response] Show all
